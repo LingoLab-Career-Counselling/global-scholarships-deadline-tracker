@@ -1,0 +1,13 @@
+{
+  "organization": "LingoLab & Career Counselling",
+  "website": "https://lingolab.pk/",
+  "liveTrackerUrl": "https://lingolab.pk/scholarship-finder/",
+  "featuredPrograms": [
+    { "program": "Chevening Scholarships", "region": "United Kingdom", "fundingType": "Fully Funded" },
+    { "program": "Commonwealth Scholarships", "region": "United Kingdom", "fundingType": "Fully Funded / Partial" },
+    { "program": "Erasmus Mundus Joint Masters", "region": "Europe", "fundingType": "Fully Funded" },
+    { "program": "DAAD Scholarships", "region": "Germany", "fundingType": "Fully Funded / Stipend" },
+    { "program": "CSC Government Scholarship", "region": "China", "fundingType": "Fully Funded" },
+    { "program": "Global Korea Scholarship (GKS)", "region": "South Korea", "fundingType": "Fully Funded" }
+  ]
+}
